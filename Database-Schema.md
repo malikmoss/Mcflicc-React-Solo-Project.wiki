@@ -26,15 +26,12 @@ Welcome to the McFlick-Project wiki!
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `photo`              | image     | not null                       |
+| `albumId`            | integer   | not null                       |
 | `authorId`           | integer   | not null, indexed, foreign key |
-| `tagId`              | integer   | not null                       |
-| `commentId`          | integer   | not null
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
 - `authorId` references `Users` table
-- `tagId` references `Tags` table
-- `comentId` references `Comments` table
 - index on `authorId` 
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Tags` association
@@ -44,12 +41,10 @@ Welcome to the McFlick-Project wiki!
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `photoId`         | integer   | not null, primary key          |
 | `userId`          | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `photoId` references `Photos` table
 - `userId` references `Users` table
 - unique index on `[photoId, userId]` 
 - Sequelize `belongsTo` `Users` association
@@ -61,17 +56,12 @@ Welcome to the McFlick-Project wiki!
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `type`            | varcahr   | not null
-| `photoId`         | integer   | not null, indexed, foreign key |
-| `userId`          | integer   | not null, indexed, foreign key | ⚠️ 
+| `type`            | varcahr   | not null                       | 
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `photoId` references `Photos` table
-- `userId` references `Users` table
-- unique index on `[photoId, userId]`
 - Sequelize `belongsTo` `Photos` association
-- Sequelize `belongsTo` `userId` association :warning:
+- Sequelize `belongsTo` `userId` association
 
 
 ## `Comments`
