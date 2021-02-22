@@ -35,7 +35,7 @@ Welcome to the McFlick-Project wiki!
 - `authorId` references `Users` table
 - `tagId` references `Tags` table
 - `comentId` references `Comments` table
-- index on `authorId` :warning:
+- index on `authorId` 
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Tags` association
 
