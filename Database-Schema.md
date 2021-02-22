@@ -1,6 +1,6 @@
 Welcome to the McFlick-Project wiki!
 
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/6033b7ddfcdcb6230b20ef75'> </iframe>
+![](C:\Users\cedri\Downloads)
 
 ### Schema for PostgresQL using Sequelize
 
