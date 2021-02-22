@@ -41,6 +41,7 @@ Welcome to the McFlick-Project wiki!
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `name`            | varcahr   | not null
 | `userId`          | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
@@ -79,3 +80,12 @@ Welcome to the McFlick-Project wiki!
 - `authorId` references `Users` table
 - Sequelize `belongsTo` photoId association
 - Sequelize `belongsTo` `userId` association
+
+## `photos_tags`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `photoId`         | integer   | not null, primary key          |
+| `tagId`           | integer   | not null, indexed, foreign key |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
