@@ -11,17 +11,20 @@
 - Users are able to post photos regarding nonstandard McDonald's
 - Users can view a list of photos on the homepage
 
-## 4. Commenting on Photos
+## 4. Albums
+- Users have the ability to create albums of photos.
+
+## 5. Commenting on Photos
 - Users are able to comment on other's photos
 
-## 5. Search Photos
+## 6. Search Photos
 - Users are able to utilize a search bar to search for specific locations or years
 
-## 6. Tags
+## 7. Tags
 - Users are able to select photos based on tags they find interesting.
 
-## 7. *Bonus*: Favorites
+## 8. *Bonus*: Favorites
 - Users are able to "favorite" photos by clicking the favorite button
 
-## 8. *Bonus*: Follows
+## 9. *Bonus*: Follows
 - Users are able to follow other users and stay up to date on their posts
