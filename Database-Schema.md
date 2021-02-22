@@ -1,5 +1,7 @@
 Welcome to the McFlick-Project wiki!
 
+![](https://dbdiagram.io/d/6033b7ddfcdcb6230b20ef75)
+
 ### Schema for PostgresQL using Sequelize
 
 ## `Users`
@@ -60,6 +62,7 @@ Welcome to the McFlick-Project wiki!
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `type`            | varcahr   | not null
 | `photoId`         | integer   | not null, indexed, foreign key |
 | `userId`          | integer   | not null, indexed, foreign key | ⚠️ 
 | `createdAt`       | datetime  | not null                       |
