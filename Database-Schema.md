@@ -1,6 +1,6 @@
 Welcome to the McFlick-Project wiki!
 
-![](https://dbdiagram.io/d/6033b7ddfcdcb6230b20ef75)
+![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6033b7ddfcdcb6230b20ef75'> </iframe>)
 
 ### Schema for PostgresQL using Sequelize
 
