@@ -62,7 +62,6 @@ Welcome to the McFlick-Project wiki!
 | `updatedAt`       | datetime  | not null                       |
 
 - Sequelize `belongsTo` `Photos` association
-- Sequelize `belongsTo` `userId` association
 
 
 ## `Comments`
