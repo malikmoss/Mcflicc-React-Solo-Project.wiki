@@ -1,8 +1,7 @@
 Welcome to the McFlick-Project wiki!
 
-![](C:\Users\cedri\Downloads)
-
 ### Schema for PostgresQL using Sequelize
+[Schema Diagram](https://dbdiagram.io/d/6033b7ddfcdcb6230b20ef75)
 
 ## `Users`
 
